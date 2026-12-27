@@ -1,0 +1,19 @@
+training:
+  lr: 0.001
+  weight_decay: 0.001
+  batch_size: 128
+  epochs: 150
+  patience: 20
+  rounds: 10
+  folds: 5
+  base_seed: 42
+encoders:
+  hidden: 64
+  drop_graph: 0.2
+  drop_seq: 0.2
+  nhead: 4
+  transformer_layers: 2
+  dim_ff: 128
+head:
+  head_hidden: 32
+  drop_head: 0.3

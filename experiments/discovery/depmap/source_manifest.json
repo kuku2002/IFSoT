@@ -1,0 +1,32 @@
+[
+  {
+    "file": "CRISPRInferredCommonEssentials.csv",
+    "bytes": 20795,
+    "sha256": "0352de5335ae3bf72250dd136d1b0df87a6b72f653df34c2560cce17c0e7d928",
+    "url": "https://ndownloader.figshare.com/files/51064916"
+  },
+  {
+    "file": "Gene.csv",
+    "bytes": 16564061,
+    "sha256": "dfb5f74496ca17baf67f215a44f06197ddd835685813aede75754876b62b19db",
+    "url": "https://ndownloader.figshare.com/files/51065183"
+  },
+  {
+    "file": "Model.csv",
+    "bytes": 645696,
+    "sha256": "b7a0c1385e6cef30132b56aff61f1261d11e3f490490b355c430d32ee0dbdcfa",
+    "url": "https://ndownloader.figshare.com/files/51065297"
+  },
+  {
+    "file": "CRISPRGeneDependency.csv",
+    "bytes": 421115594,
+    "sha256": "76f2df90bc2a0d70bac667dda83a052d04a1220cdc70e01ce0f6508d59ebea40",
+    "url": "https://ndownloader.figshare.com/files/51064631"
+  },
+  {
+    "file": "CRISPRGeneEffect.csv",
+    "bytes": 428678699,
+    "sha256": "3d8f3ec6dbf2db7ff834b79b508622ec0b226f3518003fe96ecf5a4fcf167e3b",
+    "url": "https://ndownloader.figshare.com/files/51064667"
+  }
+]

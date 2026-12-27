@@ -1,0 +1,63 @@
+{
+  "files": {
+    "raw/string_SYMBOLS_highconf.tsv": {
+      "bytes": 15595685,
+      "sha256": "1bbb82c9522ddeefda276063b5451719a132bd4de4b0a43bb0c330354a2d7f87"
+    },
+    "raw/multiomics_features.tsv": {
+      "bytes": 12241307,
+      "sha256": "9299c91fdc6e5b09c1cd13942f214bc34d96834da0c010705b10ef9299e4bb7a"
+    },
+    "raw/pancan_genelist_for_train.tsv": {
+      "bytes": 28316,
+      "sha256": "38bd3fb74443c13b072cecb40c28a1da913ff900eef440e9da3587ebe6dcbd5a"
+    },
+    "raw/go.obo": {
+      "bytes": 35266549,
+      "sha256": "be1e8bb014140738729bf555f638bb605e1a48c149671d41a6bcd074db6b851a"
+    },
+    "raw/goa_human.gaf.gz": {
+      "bytes": 15530828,
+      "sha256": "37569713d1156138dc569fe6cd358727de4e0f92d9bebd08ef06044af3913d0c"
+    }
+  },
+  "main_cohort": {
+    "genes": 12582,
+    "labelled": 1987,
+    "positive": 723,
+    "negative": 1264
+  },
+  "go_version": "releases/2025-10-10",
+  "external_embedding": {
+    "file": "go_term_embeddings_GO-2025-10-10_3072d.pickle",
+    "go_release": "2025-10-10",
+    "purpose": "main experiment",
+    "bytes": 1186874910,
+    "sha256": "2522079d9941a15f0c2e182f3e3a0394d33aff97a3336e7a271dd8b5effa6039",
+    "download_url": "https://zenodo.org/records/25402546/files/go_term_embeddings_GO-2025-10-10_3072d.pickle?download=1"
+  },
+  "gaf_source": "https://release.geneontology.org/2025-10-10/annotations/goa_human.gaf.gz",
+  "external_modig": {
+    "source": "https://github.com/zjupgx/modig",
+    "directory": "raw/modig/simmatrix",
+    "files": [
+      "GOSemSim_matrix.csv",
+      "expsim_matrix.csv",
+      "seqsim_rrbs_matrix.csv",
+      "pathsim_matrix.csv"
+    ],
+    "archive": "https://doi.org/10.5281/zenodo.7057241"
+  },
+  "external_temporal_embedding": {
+    "file": "go_term_embeddings_GO-2024-11-03_3072d.pickle",
+    "go_release": "2024-11-03",
+    "purpose": "temporal evaluation",
+    "bytes": 489124012,
+    "sha256": "78f06a8865d6dd04dff3f01ced529c2166668094397f1ba99e51463c833a8eff",
+    "download_url": "https://zenodo.org/records/25402546/files/go_term_embeddings_GO-2024-11-03_3072d.pickle?download=1"
+  },
+  "embedding_record": {
+    "doi": "10.5281/zenodo.25402546",
+    "url": "https://doi.org/10.5281/zenodo.25402546"
+  }
+}

@@ -1,0 +1,52 @@
+tabular:
+  lr: 0.001
+  weight_decay: 0.001
+  batch_size: 128
+  epochs: 150
+  patience: 20
+  rounds: 10
+  folds: 5
+  base_seed: 42
+  min_bin: 8
+  drop: 0.2
+modig:
+  hidden1: 300
+  hidden2: 100
+  dropout: 0.25
+  thr_go: 0.8
+  thr_exp: 0.8
+  thr_seq: 0.8
+  thr_path: 0.6
+  attn_alpha: 0.6
+  lr: 0.001
+  weight_decay: 0.0005
+  pos_weight: 2.7
+  epochs: 1000
+  patience: 20
+  rounds: 10
+  folds: 5
+  base_seed: 42
+hgdc:
+  hidden: 100
+  dropout: 0.5
+  edge_drop: 0.5
+  ppr_alpha: 0.9
+  ppr_eps: 0.0001
+  lr: 0.001
+  weight_decay: 0.00001
+  epochs: 100
+  patience: 20
+  rounds: 10
+  folds: 5
+  base_seed: 42
+emogi:
+  hidden: [300, 100]
+  dropout: 0.5
+  lr: 0.001
+  weight_decay: 0.005
+  pos_weight: 45.0
+  epochs: 2000
+  patience: 500
+  rounds: 10
+  folds: 5
+  base_seed: 42
